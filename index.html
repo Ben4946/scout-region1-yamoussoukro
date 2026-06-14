@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scout Région 1 – Division de Yamoussoukro | Site Officiel</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Bienvenue sur le site officiel des scouts de la Région 1 de la Division de Yamoussoukro. Découvrez nos districts, nos groupes scouts paroissiaux, nos activités et nos communiqués officiels.">
+  <meta name="keywords" content="scout, scoutisme, Côte d'Ivoire, Yamoussoukro, Région 1, jeunesse, éducation, louveteaux, éclaireurs, routiers, engagement">
+  <meta name="author" content="Secrétariat Régional de la Région 1">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Favicon (Utilise l'icône de la fleur de lis) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚜️</text></svg>">
+  
+  <!-- Préchargement des feuilles de style -->
+  <link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+
+  <!-- EN-TÊTE / BARRE DE NAVIGATION -->
+  <header>
+    <div class="container navbar">
+      <!-- Logo et Titre -->
+      <a href="#accueil" class="nav-logo" id="logo-brand">
+        <!-- SVG personnalisé représentant une fleur de lis scoute stylisée et moderne -->
+        <svg width="45" height="45" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50 5C50 5 42 28 25 32C18 33.6 8 36 8 46C8 58 24 58 35 52C32 68 45 85 50 95C55 85 68 68 65 52C76 58 92 58 92 46C92 36 82 33.6 75 32C58 28 50 5 50 5Z" fill="#0f5132"/>
+          <path d="M22 62C38 68 62 68 78 62C72 58 28 58 22 62Z" fill="#ffc107"/>
+          <circle cx="50" cy="45" r="7" fill="#ffc107"/>
+        </svg>
+        <div class="nav-brand">
+          <span class="title">Scout Région 1</span>
+          <span class="subtitle">Division de Yamoussoukro</span>
+        </div>
+      </a>
+
+      <!-- Menu de Navigation Principal (Ordinateur) -->
+      <ul class="nav-menu">
+        <li><a href="#accueil" class="active">Accueil</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" onclick="event.preventDefault();">La Région <i class="bi bi-chevron-down" style="font-size:0.8rem; margin-left:3px;"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#organisation">Organisation</a></li>
+            <li><a href="#districts-groupes">Districts & Groupes</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" onclick="event.preventDefault();">Vie Scoute <i class="bi bi-chevron-down" style="font-size:0.8rem; margin-left:3px;"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#activities">Activités</a></li>
+            <li><a href="#news">Actualités</a></li>
+            <li><a href="#gallery">Galerie Photos</a></li>
+          </ul>
+        </li>
+        <li><a href="#documents">Documents</a></li>
+      </ul>
+
+      <!-- CTA / Hamburger -->
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary btn-sm">Nous contacter <i class="bi bi-envelope"></i></a>
+      </div>
+      
+      <div class="burger-menu" id="burger-btn">
+        <i class="bi bi-list"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL (DYNAMIQUE SPA) -->
+  <main id="app-content">
+    <!-- Le contenu de la page sera injecté ici par js/app.js -->
+    <div style="padding: 100px 0; text-align: center;">
+      <div style="display: inline-block; width: 50px; height: 50px; border: 5px solid #e9ecef; border-top-color: var(--color-primary); border-radius: 50%; animation: spin 1s linear infinite;"></div>
+      <p style="margin-top: 20px; color: var(--color-text-muted);">Chargement du site...</p>
+    </div>
+  </main>
+
+  <!-- PIED DE PAGE (FOOTER) -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- A propos de la Région -->
+      <div class="footer-about">
+        <div class="logo-area">
+          <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5C50 5 42 28 25 32C18 33.6 8 36 8 46C8 58 24 58 35 52C32 68 45 85 50 95C55 85 68 68 65 52C76 58 92 58 92 46C92 36 82 33.6 75 32C58 28 50 5 50 5Z" fill="#ffffff"/>
+            <circle cx="50" cy="45" r="7" fill="#ffc107"/>
+          </svg>
+          <span>Scout Région 1</span>
+        </div>
+        <p>Éduquer les jeunes d'aujourd'hui pour un monde meilleur demain. Fondé sur les valeurs scoutes d'engagement, de foi, de discipline et de service.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" style="background-color:rgba(255,255,255,0.1); color:white;"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon" style="background-color:rgba(255,255,255,0.1); color:white;"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon" style="background-color:rgba(255,255,255,0.1); color:white;"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Liens rapides -->
+      <div class="footer-col">
+        <h4>Liens rapides</h4>
+        <ul class="footer-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#organisation">Organisation</a></li>
+          <li><a href="#districts-groupes">Districts & Groupes</a></li>
+          <li><a href="#activities">Activités</a></li>
+        </ul>
+      </div>
+
+      <!-- Informations -->
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul class="footer-links">
+          <li><a href="#news">Actualités</a></li>
+          <li><a href="#gallery">Galerie Photos</a></li>
+          <li><a href="#documents">Documents Publics</a></li>
+          <li><a href="#contact">Contact & Localisation</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacts rapides -->
+      <div class="footer-col">
+        <h4>Contactez-nous</h4>
+        <div class="footer-contact-info">
+          <div>
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Yamoussoukro, Côte d'Ivoire</span>
+          </div>
+          <div>
+            <i class="bi bi-telephone-fill"></i>
+            <span>+225 07 12 34 56 78</span>
+          </div>
+          <div>
+            <i class="bi bi-envelope-fill"></i>
+            <span>contact@scoutregion1.ci</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bas de page -->
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Scout Région 1 – Division de Yamoussoukro. Tous droits réservés.</span>
+      <div style="display: flex; gap: 15px; align-items: center;">
+        <a href="#mentions-legales" style="font-size: 0.85rem; opacity: 0.8;">Mentions légales</a>
+        <span style="opacity: 0.3;">|</span>
+        <button class="admin-lock-btn" id="admin-lock-link" onclick="window.location.hash = '#admin';" title="Espace Administration">
+          <i class="bi bi-lock-fill"></i> Administration
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MODALS DE L'APPLICATION (SPA)
+       ========================================== -->
+
+  <!-- 1. LIGHTBOX PHOTO (GALERIE) -->
+  <div class="modal" id="lightbox-modal">
+    <div class="lightbox-content">
+      <button class="lightbox-close"><i class="bi bi-x-lg"></i></button>
+      <img src="" alt="Aperçu image" class="lightbox-img">
+      <div class="lightbox-title">Légende de la photo</div>
+    </div>
+  </div>
+
+  <!-- 2. FORMULAIRES DE CRÉATION ET MODIFICATION (CRUD ADMIN) -->
+  <div class="modal" id="form-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title">Titre du formulaire</h3>
+        <button class="modal-close" onclick="closeCrudModal()"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <div class="modal-body">
+        <!-- Rempli dynamiquement en JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. MENU DE NAVIGATION MOBILE OVERLAY -->
+  <div class="mobile-nav-modal" id="mobile-nav">
+    <div class="mobile-nav-header">
+      <a href="#accueil" class="nav-logo">
+        <svg width="35" height="35" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50 5C50 5 42 28 25 32C18 33.6 8 36 8 46C8 58 24 58 35 52C32 68 45 85 50 95C55 85 68 68 65 52C76 58 92 58 92 46C92 36 82 33.6 75 32C58 28 50 5 50 5Z" fill="#0f5132"/>
+        </svg>
+        <span>Scout Région 1</span>
+      </a>
+      <button class="modal-close" id="close-mobile-nav" style="font-size: 2rem;"><i class="bi bi-x-lg"></i></button>
+    </div>
+    
+    <ul class="mobile-nav-menu">
+      <li><a href="#accueil">Accueil</a></li>
+      <li class="mobile-section-title">La Région</li>
+      <li><a href="#a-propos">À propos</a></li>
+      <li><a href="#organisation">Organisation</a></li>
+      <li><a href="#districts-groupes">Districts & Groupes</a></li>
+      <li class="mobile-section-title">Vie Scoute</li>
+      <li><a href="#activities">Activités</a></li>
+      <li><a href="#news">Actualités</a></li>
+      <li><a href="#gallery">Galerie Photos</a></li>
+      <li class="mobile-section-title">Ressources</li>
+      <li><a href="#documents">Documents</a></li>
+    </ul>
+
+    <div class="mobile-nav-cta">
+      <a href="#contact" class="btn btn-primary" style="width: 100%;">Nous contacter <i class="bi bi-envelope"></i></a>
+    </div>
+  </div>
+
+  <!-- Styles CSS d'animation pour le chargement -->
+  <style>
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- CHARGEMENT DES SCRIPTS -->
+  <script src="js/data.js?v=3"></script>
+  <script src="js/app.js?v=3"></script>
+</body>
+</html>
